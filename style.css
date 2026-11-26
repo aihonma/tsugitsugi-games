@@ -83,8 +83,6 @@ a.tag{text-decoration:underline;text-underline-offset:4px;min-height:44px;displa
 .mini img{width:44px;height:44px;border-radius:10px;border:2px solid var(--ink)}
 .mini span{margin-left:auto;background:var(--ink);color:var(--white);border-radius:999px;padding:2px 12px;font-size:13px;white-space:nowrap}
 
-.about{border-top:3px dashed var(--fg);padding-block:28px;font-size:13px;font-weight:500;display:grid;gap:6px}
-.about h3{font-size:14px;font-weight:900}
 footer{padding-block:20px 40px;font-size:12px;font-weight:500}
 
 /* 暗いゲーム（放課後の異変）の LP：同じ形のまま、色だけ夜にする */
@@ -104,7 +102,7 @@ footer{padding-block:20px 40px;font-size:12px;font-weight:500}
 @media(min-width:900px){
  .wrap{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px))}
  .hero{padding:52px 48px 48px}
- .cards{grid-template-columns:repeat(3,1fr);gap:22px}
+ .cards{grid-template-columns:repeat(2,1fr);gap:22px}
  .card{grid-template-columns:1fr;align-content:start}
  .card picture{display:block}
  .card img{width:100%;height:auto;aspect-ratio:16/9;border-radius:12px}
@@ -115,6 +113,6 @@ footer{padding-block:20px 40px;font-size:12px;font-weight:500}
  .gallery{grid-template-columns:1fr 1fr;gap:28px}
  .again{padding:40px 44px;justify-items:start}
  .mini{grid-template-columns:repeat(2,1fr)}
- .about{grid-template-columns:200px 1fr}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.copy{word-break:keep-all;overflow-wrap:anywhere}
