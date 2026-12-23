@@ -11,11 +11,11 @@
 <meta property="og:description" content="ルールはかんたん、気づけばもう1回。つぎつぎゲームズは、Roblox で遊べるゲームをつぎつぎ作っています。">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fff7e6">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='16' fill='%23ffd23f' stroke='%231d1633' stroke-width='6'/%3E%3Cpath d='M25 18l22 14-22 14z' fill='%231d1633'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#3a63d8">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://aihonma.github.io/tsugitsugi-games/">
 <meta property="og:url" content="https://aihonma.github.io/tsugitsugi-games/">
 <meta property="og:image" content="https://aihonma.github.io/tsugitsugi-games/img/og-home-ja.jpg">
@@ -23,63 +23,33 @@
 <link rel="alternate" hreflang="ja" href="https://aihonma.github.io/tsugitsugi-games/">
 <link rel="alternate" hreflang="en" href="https://aihonma.github.io/tsugitsugi-games/en/">
 <link rel="alternate" hreflang="x-default" href="https://aihonma.github.io/tsugitsugi-games/">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=8944ac02">
 </head>
-<body>
-<header><div class="wrap bar"><a class="logo" href="index.html">つぎつぎゲームズ</a><div class="right"><span class="tag">Roblox ゲーム</span><a class="lang" href="en/index.html" hreflang="en" aria-label="English version">English</a></div></div></header>
-<main class="wrap">
-<section class="hero">
- <span class="sticker">Robloxで公開中！</span>
- <h1>ルールは<wbr>かんたん。<br><em>気づけば、</em><br><i>もう1回。</i></h1>
- <p class="lead">Roblox で遊べるゲームを、つぎつぎ作っています。新作も準備中！</p>
+<body class="home">
+<section class="stage">
+<canvas id="run" class="dot" aria-hidden="true"></canvas>
+<div class="wrap">
+<header class="bar"><a class="logo box" href="index.html">つぎつぎゲームズ</a><a class="lang box" href="en/index.html" hreflang="en" lang="en" aria-label="English version">English</a></header>
+<h1>ルールは<wbr>かんたん。<br>気づけば、<br>もう1回。</h1>
+<p class="lead box">Roblox で遊べるゲームを、つぎつぎ作っています。新作も準備中！</p>
+<div class="pad"><span class="count box">ボタン <span id="count">0</span>こ</span><button class="btn" id="pause" type="button" data-stop="とめる" data-go="うごかす">とめる</button><button class="btn main" id="jump" type="button">ジャンプ！</button></div>
+</div>
 </section>
-<section class="list" aria-label="ゲーム一覧">
- <h2>遊べるゲーム</h2>
- <div class="cards">
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/76375666564579" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="img/covered-thumb1.jpg"><img src="img/covered-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">食べさせろ！</span><h3>カバード<wbr>シューティング</h3><p>1人でも2人でも・肉でおなかいっぱいに</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/76375666564579" target="_blank" rel="noopener">▶ Robloxで遊ぶ</a><a class="more" href="covered-shooting.html">くわしく見る →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/98364830931506" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="img/grape-thumb1-ja.jpg"><img src="img/grape-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">キャッチ！</span><h3>グルコースマン<wbr> ごじゃぶどう<wbr>大作戦</h3><p>1人用・落ちてくるぶどうをキャッチ</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/98364830931506" target="_blank" rel="noopener">▶ Robloxで遊ぶ</a><a class="more" href="grape-catch.html">くわしく見る →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/127735778781906" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="img/sneaky-thumb1-ja.jpg"><img src="img/sneaky-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">ばけろ！</span><h3>ばけて<wbr>ズルズル</h3><p>最大6人・うどんをこっそりすすれ</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/127735778781906" target="_blank" rel="noopener">▶ Robloxで遊ぶ</a><a class="more" href="sneaky-slurp.html">くわしく見る →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/92962301802491" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="img/skate-thumb1-ja.jpg"><img src="img/skate-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">とべ！</span><h3>すべって！<wbr>トリックパーク</h3><p>90秒・空の島でトリックバトル</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/92962301802491" target="_blank" rel="noopener">▶ Robloxで遊ぶ</a><a class="more" href="trick-park.html">くわしく見る →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/75810405623673" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="img/wobbly-thumb1-title.jpg"><img src="img/wobbly-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">のぼれ！</span><h3>ぐにゃぐにゃ<wbr>登山</h3><p>1人でも・終わりのない山</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/75810405623673" target="_blank" rel="noopener">▶ Robloxで遊ぶ</a><a class="more" href="wobbly-climb.html">くわしく見る →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/83336165733045" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="img/dosukoi-thumb1-title.jpg"><img src="img/dosukoi-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">ふっとばせ！</span><h3>どすこい<wbr>サバイバル</h3><p>最大12人・島から押し出せ</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/83336165733045" target="_blank" rel="noopener">▶ Robloxで遊ぶ</a><a class="more" href="dosukoi.html">くわしく見る →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/108962761637811" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="img/color-thumb1.jpg"><img src="img/color-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">ぬりまくれ！</span><h3>カラー<wbr>パニック！</h3><p>60秒・床をチームの色に</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/108962761637811" target="_blank" rel="noopener">▶ Robloxで遊ぶ</a><a class="more" href="color-panic.html">くわしく見る →</a></div>
-</article>
-<article class="card dark">
- <a class="cover" href="https://www.roblox.com/games/102883143397260" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="img/anomaly-thumb1-title.jpg"><img src="img/anomaly-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">見やぶれ。</span><h3>放課後の<wbr>異変</h3><p>1人用・いつもと違ったら引き返せ</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/102883143397260" target="_blank" rel="noopener">▶ Robloxで遊ぶ</a><a class="more" href="after-school.html">くわしく見る →</a></div>
-</article>
- </div>
- <p class="note">※ ボタンを押すと Roblox のゲームページが開きます。遊ぶには Roblox のアカウントが必要です。いまはどのゲームも16歳以上が対象です。</p>
-</section>
-</main>
-<footer><div class="wrap">Roblox は Roblox Corporation の商標です。このページは Roblox Corporation のものではありません。</div></footer>
+<main class="under"><div class="wrap">
+<h2>あたらしいゲーム</h2>
+<article class="new box"><img class="wide" src="img/covered-thumb1.jpg" width="1280" height="720" alt=""><div><span class="verb">食べさせろ！</span><h3>カバード<wbr>シューティング</h3><p>1人でも2人でも・肉でおなかいっぱいに</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/76375666564579" target="_blank" rel="noopener">Robloxで遊ぶ</a><a class="btn" href="covered-shooting.html" aria-label="くわしく見る: カバード シューティング">くわしく見る</a></div></div></article>
+<div class="grid">
+<article class="tile box"><img src="img/grape-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">キャッチ！</span><h3>グルコースマン<wbr> ごじゃぶどう<wbr>大作戦</h3><p>1人用・落ちてくるぶどうをキャッチ</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/98364830931506" target="_blank" rel="noopener">Robloxで遊ぶ</a><a class="btn" href="grape-catch.html" aria-label="くわしく見る: グルコースマン ごじゃぶどう大作戦">くわしく見る</a></div></article>
+<article class="tile box"><img src="img/sneaky-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">ばけろ！</span><h3>ばけて<wbr>ズルズル</h3><p>最大6人・うどんをこっそりすすれ</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/127735778781906" target="_blank" rel="noopener">Robloxで遊ぶ</a><a class="btn" href="sneaky-slurp.html" aria-label="くわしく見る: ばけてズルズル">くわしく見る</a></div></article>
+<article class="tile box"><img src="img/skate-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">とべ！</span><h3>すべって！<wbr>トリックパーク</h3><p>90秒・空の島でトリックバトル</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/92962301802491" target="_blank" rel="noopener">Robloxで遊ぶ</a><a class="btn" href="trick-park.html" aria-label="くわしく見る: すべって！トリックパーク">くわしく見る</a></div></article>
+<article class="tile box"><img src="img/wobbly-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">のぼれ！</span><h3>ぐにゃぐにゃ<wbr>登山</h3><p>1人でも・終わりのない山</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/75810405623673" target="_blank" rel="noopener">Robloxで遊ぶ</a><a class="btn" href="wobbly-climb.html" aria-label="くわしく見る: ぐにゃぐにゃ登山">くわしく見る</a></div></article>
+<article class="tile box"><img src="img/dosukoi-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">ふっとばせ！</span><h3>どすこい<wbr>サバイバル</h3><p>最大12人・島から押し出せ</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/83336165733045" target="_blank" rel="noopener">Robloxで遊ぶ</a><a class="btn" href="dosukoi.html" aria-label="くわしく見る: どすこいサバイバル">くわしく見る</a></div></article>
+<article class="tile box"><img src="img/color-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">ぬりまくれ！</span><h3>カラー<wbr>パニック！</h3><p>60秒・床をチームの色に</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/108962761637811" target="_blank" rel="noopener">Robloxで遊ぶ</a><a class="btn" href="color-panic.html" aria-label="くわしく見る: カラーパニック！">くわしく見る</a></div></article>
+<article class="tile box"><img src="img/anomaly-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">見やぶれ。</span><h3>放課後の<wbr>異変</h3><p>1人用・いつもと違ったら引き返せ</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/102883143397260" target="_blank" rel="noopener">Robloxで遊ぶ</a><a class="btn" href="after-school.html" aria-label="くわしく見る: 放課後の異変">くわしく見る</a></div></article>
+<div class="tile box soon"><h3>つぎのゲーム</h3><p>じゅんび中</p></div>
+</div>
+</div></main>
+<footer><div class="wrap"><p>※ ボタンを押すと Roblox のゲームページが開きます。遊ぶには Roblox のアカウントが必要です。いまはどのゲームも16歳以上が対象です。</p><p>Roblox は Roblox Corporation の商標です。このページは Roblox Corporation のものではありません。</p></div></footer>
+<script src="game.js?v=6a80c48b"></script>
 </body>
 </html>

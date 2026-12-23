@@ -11,11 +11,11 @@
 <meta property="og:description" content="Simple rules. One more round, then another. TSUGITSUGI GAMES makes Roblox games, one after another.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fff7e6">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='16' fill='%23ffd23f' stroke='%231d1633' stroke-width='6'/%3E%3Cpath d='M25 18l22 14-22 14z' fill='%231d1633'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#3a63d8">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://aihonma.github.io/tsugitsugi-games/en/">
 <meta property="og:url" content="https://aihonma.github.io/tsugitsugi-games/en/">
 <meta property="og:image" content="https://aihonma.github.io/tsugitsugi-games/img/og-home-en.jpg">
@@ -23,63 +23,33 @@
 <link rel="alternate" hreflang="ja" href="https://aihonma.github.io/tsugitsugi-games/">
 <link rel="alternate" hreflang="en" href="https://aihonma.github.io/tsugitsugi-games/en/">
 <link rel="alternate" hreflang="x-default" href="https://aihonma.github.io/tsugitsugi-games/">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=8944ac02">
 </head>
-<body>
-<header><div class="wrap bar"><a class="logo" href="index.html">TSUGITSUGI GAMES</a><div class="right"><span class="tag">Roblox games</span><a class="lang" href="../index.html" hreflang="ja" aria-label="日本語のページ">日本語</a></div></div></header>
-<main class="wrap">
-<section class="hero">
- <span class="sticker">Now on Roblox!</span>
- <h1>Simple rules.<br><em>Before you know it,</em><br><i>one more round.</i></h1>
- <p class="lead">We make Roblox games, one after another. More on the way!</p>
+<body class="home">
+<section class="stage">
+<canvas id="run" class="dot" aria-hidden="true"></canvas>
+<div class="wrap">
+<header class="bar"><a class="logo box" href="index.html">TSUGITSUGI GAMES</a><a class="lang box" href="../index.html" hreflang="ja" lang="ja" aria-label="日本語のページ">日本語</a></header>
+<h1>Simple rules.<br>Before you know it,<br>one more round.</h1>
+<p class="lead box">We make Roblox games, one after another. More on the way!</p>
+<div class="pad"><span class="count box">Buttons: <span id="count">0</span></span><button class="btn" id="pause" type="button" data-stop="Pause" data-go="Play">Pause</button><button class="btn main" id="jump" type="button">Jump!</button></div>
+</div>
 </section>
-<section class="list" aria-label="Game list">
- <h2>Our games</h2>
- <div class="cards">
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/76375666564579" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="../img/covered-thumb1-en.jpg"><img src="../img/covered-icon-en.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">Feed &#x27;em!</span><h3>Covered Shooting</h3><p>Solo or 2 players · Feed the hungry enemies</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/76375666564579" target="_blank" rel="noopener">▶ Play on Roblox</a><a class="more" href="covered-shooting.html">See details →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/98364830931506" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="../img/grape-thumb1-en.jpg"><img src="../img/grape-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">Catch!</span><h3>GlucoseMan Grape Catch</h3><p>Solo · Catch the falling grapes</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/98364830931506" target="_blank" rel="noopener">▶ Play on Roblox</a><a class="more" href="grape-catch.html">See details →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/127735778781906" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="../img/sneaky-thumb1-en.jpg"><img src="../img/sneaky-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">Hide!</span><h3>Sneaky Slurp!</h3><p>Up to 6 players · Slurp udon in secret</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/127735778781906" target="_blank" rel="noopener">▶ Play on Roblox</a><a class="more" href="sneaky-slurp.html">See details →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/92962301802491" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="../img/skate-thumb1-en.jpg"><img src="../img/skate-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">Send it!</span><h3>Trick Park!</h3><p>90 seconds · Trick battle in the sky</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/92962301802491" target="_blank" rel="noopener">▶ Play on Roblox</a><a class="more" href="trick-park.html">See details →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/75810405623673" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="../img/wobbly-thumb1-title.jpg"><img src="../img/wobbly-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">Climb!</span><h3>Wobbly Climb</h3><p>Solo or with friends · A mountain that never ends</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/75810405623673" target="_blank" rel="noopener">▶ Play on Roblox</a><a class="more" href="wobbly-climb.html">See details →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/83336165733045" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="../img/dosukoi-thumb1-title.jpg"><img src="../img/dosukoi-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">Shove &#x27;em off!</span><h3>Dosukoi Survival</h3><p>Up to 12 players · Push them off the island</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/83336165733045" target="_blank" rel="noopener">▶ Play on Roblox</a><a class="more" href="dosukoi.html">See details →</a></div>
-</article>
-<article class="card">
- <a class="cover" href="https://www.roblox.com/games/108962761637811" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="../img/color-thumb1.jpg"><img src="../img/color-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">Paint it all!</span><h3>Color Panic!</h3><p>60 seconds · Paint the floor your color</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/108962761637811" target="_blank" rel="noopener">▶ Play on Roblox</a><a class="more" href="color-panic.html">See details →</a></div>
-</article>
-<article class="card dark">
- <a class="cover" href="https://www.roblox.com/games/102883143397260" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(min-width:900px)" srcset="../img/anomaly-thumb1-title.jpg"><img src="../img/anomaly-icon.jpg" alt=""></picture></a>
- <div class="ctext"><span class="verb">Spot it.</span><h3>After School Anomaly</h3><p>Solo · If anything is different, turn back</p></div>
- <div class="cbtns"><a class="play" href="https://www.roblox.com/games/102883143397260" target="_blank" rel="noopener">▶ Play on Roblox</a><a class="more" href="after-school.html">See details →</a></div>
-</article>
- </div>
- <p class="note">Buttons open the game page on Roblox. You need a Roblox account to play. All games are currently for ages 16+.</p>
-</section>
-</main>
-<footer><div class="wrap">Roblox is a trademark of Roblox Corporation. This site is not affiliated with Roblox Corporation.</div></footer>
+<main class="under"><div class="wrap">
+<h2>New game</h2>
+<article class="new box"><img class="wide" src="../img/covered-thumb1-en.jpg" width="1280" height="720" alt=""><div><span class="verb">Feed &#x27;em!</span><h3>Covered Shooting</h3><p>Solo or 2 players · Feed the hungry enemies</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/76375666564579" target="_blank" rel="noopener">Play on Roblox</a><a class="btn" href="covered-shooting.html" aria-label="See details: Covered Shooting">See details</a></div></div></article>
+<div class="grid">
+<article class="tile box"><img src="../img/grape-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">Catch!</span><h3>GlucoseMan Grape Catch</h3><p>Solo · Catch the falling grapes</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/98364830931506" target="_blank" rel="noopener">Play on Roblox</a><a class="btn" href="grape-catch.html" aria-label="See details: GlucoseMan Grape Catch">See details</a></div></article>
+<article class="tile box"><img src="../img/sneaky-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">Hide!</span><h3>Sneaky Slurp!</h3><p>Up to 6 players · Slurp udon in secret</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/127735778781906" target="_blank" rel="noopener">Play on Roblox</a><a class="btn" href="sneaky-slurp.html" aria-label="See details: Sneaky Slurp!">See details</a></div></article>
+<article class="tile box"><img src="../img/skate-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">Send it!</span><h3>Trick Park!</h3><p>90 seconds · Trick battle in the sky</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/92962301802491" target="_blank" rel="noopener">Play on Roblox</a><a class="btn" href="trick-park.html" aria-label="See details: Trick Park!">See details</a></div></article>
+<article class="tile box"><img src="../img/wobbly-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">Climb!</span><h3>Wobbly Climb</h3><p>Solo or with friends · A mountain that never ends</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/75810405623673" target="_blank" rel="noopener">Play on Roblox</a><a class="btn" href="wobbly-climb.html" aria-label="See details: Wobbly Climb">See details</a></div></article>
+<article class="tile box"><img src="../img/dosukoi-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">Shove &#x27;em off!</span><h3>Dosukoi Survival</h3><p>Up to 12 players · Push them off the island</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/83336165733045" target="_blank" rel="noopener">Play on Roblox</a><a class="btn" href="dosukoi.html" aria-label="See details: Dosukoi Survival">See details</a></div></article>
+<article class="tile box"><img src="../img/color-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">Paint it all!</span><h3>Color Panic!</h3><p>60 seconds · Paint the floor your color</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/108962761637811" target="_blank" rel="noopener">Play on Roblox</a><a class="btn" href="color-panic.html" aria-label="See details: Color Panic!">See details</a></div></article>
+<article class="tile box"><img src="../img/anomaly-icon.jpg" width="384" height="384" alt="" loading="lazy"><span class="verb">Spot it.</span><h3>After School Anomaly</h3><p>Solo · If anything is different, turn back</p><div class="btns"><a class="btn main" href="https://www.roblox.com/games/102883143397260" target="_blank" rel="noopener">Play on Roblox</a><a class="btn" href="after-school.html" aria-label="See details: After School Anomaly">See details</a></div></article>
+<div class="tile box soon"><h3>Next game</h3><p>Coming soon</p></div>
+</div>
+</div></main>
+<footer><div class="wrap"><p>Buttons open the game page on Roblox. You need a Roblox account to play. All games are currently for ages 16+.</p><p>Roblox is a trademark of Roblox Corporation. This site is not affiliated with Roblox Corporation.</p></div></footer>
+<script src="../game.js?v=6a80c48b"></script>
 </body>
 </html>
