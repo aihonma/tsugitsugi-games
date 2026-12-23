@@ -88,6 +88,7 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 footer{padding-block:24px 40px;font-size:14px}
 footer p+p{margin-top:10px}
 .home footer{color:var(--white)}
+.maker a{display:inline-block;padding-block:12px}
 
 /* 暗いゲーム（放課後の異変）：同じ形のまま、色だけ夜にする */
 .night{background:var(--night)}
